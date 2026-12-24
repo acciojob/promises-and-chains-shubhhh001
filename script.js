@@ -19,7 +19,7 @@ function validateForm(event) {
         }
         else {
             setTimeout(() => {
-                reject("Oh sorry. You arent old enough.");
+                reject("Oh sorry "+ name +". You arent old enough.");
             }, 4000);
         }
 
