@@ -14,12 +14,12 @@ function validateForm(event) {
 
         if (age >= 18) {
             setTimeout(() => {
-                resolve("Welcome,.You can vote.");
+                resolve("Welcome, " + name + ". You can vote.");
             }, 4000);
         }
         else {
             setTimeout(() => {
-                reject("Oh sorry.You aren't old enough.");
+                reject("Oh sorry. You arent old enough.");
             }, 4000);
         }
 
