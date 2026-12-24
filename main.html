@@ -6,7 +6,15 @@
   </head>
 
   <body>
-    <!-- write the body here -->
+    <form onsubmit="return validateForm()">
+		<label for="age">Enter Age:</label>
+		<input type="number" id="age" required><br>
+
+		<label for="name">Enter name:</label>
+		<input type="text" id="name" required>
+
+		<button id="btn" type="submit">Submit</button>
+	</form>
 
     <script type="text/javascript" src="./script.js"></script>
   </body>
